@@ -39,5 +39,9 @@
   },
   "workspaces": [
     "packages/*"
-  ]
+  ],
+  "overrides": {
+    "ws": "^8.23.4",
+    "postcss": "^8.5.35"
+  }
 }
